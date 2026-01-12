@@ -26,7 +26,7 @@ class MyApp extends StatelessWidget {
         body: Padding(
           padding: EdgeInsets.all(20),
           child: Column(children: [
-            Center(child: Text('Bienvenidos')),
+            Center(child: Text('Bienvenidos al mundo de juanito')),
             SizedBox(height: 20),
             ElevatedButton(onPressed: () {}, child: Text('Botón 1')),
             SizedBox(height: 10),
